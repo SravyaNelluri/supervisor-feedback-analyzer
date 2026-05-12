@@ -1,0 +1,22 @@
+{
+  "transcripts": [
+    {
+      "id": "transcript-001",
+      "title": "Karthik \u2014 Positive but mostly task execution",
+      "expectedScoreHint": "Around 6",
+      "transcript": "Karthik? Haan, he is good. Very sincere boy. Comes on time, leaves on time \u2014 actually he stays late most days, I don't ask him to. He's always on the floor. He's not one of those people who sits in the office and sends emails. He's hands-on.\n\nWhat does he do? He helps me with production tracking. Earlier I used to maintain everything in my head \u2014 how many pieces came off each machine, what's the rejection rate, what's pending for dispatch. Now Karthik maintains a sheet. Every evening he updates it and sends it to me on WhatsApp. Very useful. I look at it every morning before the shift meeting.\n\nHe also handles a lot of the coordination. When we have quality complaints from Tier 1 customers, Karthik takes the first call and notes everything. He follows up with the operators and updates me. I don't have to remind him.\n\nOne good thing \u2014 he did a cycle time study on the drum brake line. He found that one setup activity was taking too long. After discussing with the line supervisor, they reduced around 10 minutes per batch.\n\nBut he does not really push back much. If I tell him to do something, he does it. I don't know if he will identify bigger problems by himself. Floor workers like him because he is polite. No complaints."
+    },
+    {
+      "id": "transcript-002",
+      "title": "Meena \u2014 Critical supervisor but strong systems signals",
+      "expectedScoreHint": "Around 7",
+      "transcript": "Meena is smart, but sometimes I feel she spends too much time on her laptop. Our work is on the floor, not only in Excel.\n\nBut yes, she built an order tracking sheet that the dispatch team now uses every day. Earlier we missed some delivery dates because nobody had one view of pending orders. Now the sheet shows dispatch risk in red. She also analyzed rejection data and found that Monday morning batches had higher defects. We had not noticed that pattern earlier.\n\nShe suggested a simple checklist before starting the Monday shift. The supervisors are still not fully following it, but at least now we know the issue.\n\nShe is not very strong at getting older workers to listen immediately. Some operators say she is too theoretical. But she keeps trying and explains calmly.\n\nIn terms of impact, dispatch follow-up has improved and we are catching delays earlier. Quality rejection discussion has become more data-based."
+    },
+    {
+      "id": "transcript-003",
+      "title": "Anil \u2014 Glowing praise but dependency risk",
+      "expectedScoreHint": "Around 5 or 6",
+      "transcript": "Anil is my right hand now. Honestly, I don't know how we managed before him. He runs my morning meetings, follows up with purchase, calls vendors, and even handles some customer calls when I am busy.\n\nHe is very dependable. If I ask him anything, he completes it. He prepares daily planning notes and reminds everyone what they need to do.\n\nBut if you ask what system he built, I am not sure. Mostly he personally manages things. The team depends on him a lot. If he is absent, people call me again.\n\nHe has reduced my workload, definitely. But I cannot say the process will run without him. He is like an extra manager for me."
+    }
+  ]
+}
