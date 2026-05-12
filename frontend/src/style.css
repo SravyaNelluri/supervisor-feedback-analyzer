@@ -1,0 +1,157 @@
+:root {
+  font-family: Inter, system-ui, Arial, sans-serif;
+  color: #172033;
+  background: #f4f6fb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.page {
+  width: min(1100px, 94vw);
+  margin: 0 auto;
+  padding: 32px 0 60px;
+}
+
+.hero {
+  background: #ffffff;
+  border: 1px solid #e4e8f2;
+  border-radius: 20px;
+  padding: 28px;
+  box-shadow: 0 10px 30px rgba(31, 42, 68, 0.06);
+  margin-bottom: 18px;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-weight: 700;
+  font-size: 12px;
+  color: #4c6fff;
+  margin: 0 0 8px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 38px;
+}
+
+h2 {
+  margin-top: 0;
+  font-size: 22px;
+}
+
+h3 {
+  margin: 0 0 8px;
+}
+
+.notice {
+  background: #fff8df;
+  border: 1px solid #ead48a;
+  padding: 14px 18px;
+  border-radius: 14px;
+  margin-bottom: 18px;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #e4e8f2;
+  border-radius: 18px;
+  padding: 22px;
+  margin-bottom: 18px;
+  box-shadow: 0 8px 24px rgba(31, 42, 68, 0.05);
+}
+
+.label {
+  display: block;
+  font-weight: 700;
+  margin: 14px 0 8px;
+}
+
+select,
+textarea {
+  width: 100%;
+  border: 1px solid #cfd6e6;
+  border-radius: 12px;
+  padding: 12px;
+  font: inherit;
+  background: #fff;
+}
+
+textarea {
+  min-height: 280px;
+  resize: vertical;
+  line-height: 1.5;
+}
+
+button {
+  margin-top: 16px;
+  border: 0;
+  border-radius: 12px;
+  padding: 12px 18px;
+  background: #243b74;
+  color: white;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+button:disabled {
+  background: #9ca8c4;
+  cursor: not-allowed;
+}
+
+.error {
+  color: #b42318;
+  background: #fff0f0;
+  border: 1px solid #ffc9c9;
+  padding: 12px;
+  border-radius: 12px;
+}
+
+.scoreBox {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+}
+
+.scoreNumber {
+  width: 78px;
+  height: 78px;
+  border-radius: 18px;
+  display: grid;
+  place-items: center;
+  background: #eef2ff;
+  color: #243b74;
+  font-size: 36px;
+  font-weight: 900;
+}
+
+.item {
+  border-left: 4px solid #d9e1f7;
+  padding: 12px 14px;
+  margin: 12px 0;
+  background: #f8faff;
+  border-radius: 10px;
+}
+
+.quote {
+  font-style: italic;
+  font-weight: 600;
+}
+
+.raw {
+  background: #172033;
+  color: #fff;
+  border-radius: 14px;
+  padding: 16px;
+}
+
+pre {
+  white-space: pre-wrap;
+  overflow-x: auto;
+}
